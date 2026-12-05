@@ -1,0 +1,6 @@
+{
+  "name": "VANTREX — Luxury Automotive Detailing & 3D Studio",
+  "description": "Ultra-premium interactive 3D sports car studio, real-time paint customization, ceramic protection, paint correction, and bespoke detailing appointments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
